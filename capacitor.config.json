@@ -1,0 +1,6 @@
+{
+  "appId": "com.oneclick.shorts",
+  "appName": "원클릭 AI 숏츠",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
